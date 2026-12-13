@@ -1,0 +1,6 @@
+# Libraries this project needs. Install them with:  pip install -r requirements.txt
+anthropic>=2.20.0      # Official SDK for talking to Claude (the AI model)
+streamlit>=1.40.0      # Turns a Python script into a web app
+pypdf>=5.0.0           # Reads text out of PDF files
+python-dotenv>=1.0.0   # Loads secret settings from a .env file
+pytest>=8.0.0          # Runs the automated tests
